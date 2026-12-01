@@ -23,4 +23,4 @@ All Glory to Lord Jesus Christ.
 # Published
 1. GitHub: https://github.com/KJC-DNN/Album131_Instrumentals_Only_Jesus_Is_Lord/releases/tag/131.0.0
 2. Archive: album-131-instrumentals-only-jesus-is-lord-cover
-3. Zenodo: 
+3. Zenodo: https://doi.org/10.5281/zenodo.24691723
